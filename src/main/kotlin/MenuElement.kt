@@ -1,0 +1,1 @@
+data class MenuElement(val title: String, val action: () -> Unit)
